@@ -74,6 +74,42 @@
         "sha256": "b584ce4bd1530db0e9d26a2a43e4dd34ccef3a36d9b6af531e1cac9be0cc2365",
         "file": "nullroot-light.png"
       }
+    },
+    {
+      "id": "ai-usage",
+      "kind": "plugin",
+      "name": "AI Usage",
+      "author": "Prabhu Mishra",
+      "version": "0.1.0",
+      "license": "MIT",
+      "description": "Your AI plans at a glance in the bar: Claude Code and Codex limits with how fast you're using them, tokens, and prepaid balances for OpenRouter, DeepSeek and Moonshot. Keys stay on your computer and go only to their own provider.",
+      "tags": [
+        "ai",
+        "bar",
+        "developer"
+      ],
+      "icon": "monitoring",
+      "source": {
+        "path": "items/plugins/ai-usage"
+      }
+    },
+    {
+      "id": "asus-control",
+      "kind": "plugin",
+      "name": "ASUS Control",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "For ASUS laptops: performance profile, GPU mode, panel overdrive, keyboard light and fan curves from the bar and the control centre. A one-time setup (asks for your password once) lets you change them without sudo.",
+      "tags": [
+        "asus",
+        "laptop",
+        "hardware"
+      ],
+      "icon": "laptop",
+      "source": {
+        "path": "items/plugins/asus-control"
+      }
     }
   ]
 }

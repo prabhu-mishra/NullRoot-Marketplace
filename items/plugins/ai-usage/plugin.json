@@ -1,0 +1,13 @@
+{
+    "name": "AI Usage",
+    "description": "Plan limits, pace, tokens and prepaid balances for your AI agents and providers.",
+    "author": "Prabhu Mishra",
+    "version": "0.1.0",
+    "icon": "monitoring",
+    "requires": [
+        "python3"
+    ],
+    "daemon": "Daemon.qml",
+    "bar": "Bar.qml",
+    "settings": "Settings.qml"
+}

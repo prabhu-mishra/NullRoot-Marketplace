@@ -1,0 +1,8 @@
+# NullRoot-Shell ASUS Control: let the wheel group change the performance
+# profile, GPU MUX / panel overdrive and fan curves without sudo every time.
+ACTION=="add|change", SUBSYSTEM=="platform-profile", \
+    RUN+="/bin/sh -c 'chgrp wheel /sys%p/profile /sys/firmware/acpi/platform_profile; chmod 664 /sys%p/profile /sys/firmware/acpi/platform_profile'"
+ACTION=="add|change", SUBSYSTEM=="firmware-attributes", KERNEL=="asus-armoury", \
+    RUN+="/bin/sh -c 'for a in gpu_mux_mode panel_overdrive; do f=/sys%p/attributes/$$a/current_value; [ -e $$f ] && chgrp wheel $$f && chmod 664 $$f; done'"
+ACTION=="add|change", SUBSYSTEM=="hwmon", ATTR{name}=="asus_custom_fan_curve", \
+    RUN+="/bin/sh -c 'chgrp wheel /sys%p/pwm*; chmod 664 /sys%p/pwm*'"

@@ -1,0 +1,18 @@
+{
+  "id": "asus-control",
+  "kind": "plugin",
+  "name": "ASUS Control",
+  "author": "Prabhu Mishra",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "For ASUS laptops: performance profile, GPU mode, panel overdrive, keyboard light and fan curves from the bar and the control centre. A one-time setup (asks for your password once) lets you change them without sudo.",
+  "tags": [
+    "asus",
+    "laptop",
+    "hardware"
+  ],
+  "icon": "laptop",
+  "source": {
+    "path": "items/plugins/asus-control"
+  }
+}

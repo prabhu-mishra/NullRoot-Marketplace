@@ -1,0 +1,18 @@
+{
+  "id": "ai-usage",
+  "kind": "plugin",
+  "name": "AI Usage",
+  "author": "Prabhu Mishra",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Your AI plans at a glance in the bar: Claude Code and Codex limits with how fast you're using them, tokens, and prepaid balances for OpenRouter, DeepSeek and Moonshot. Keys stay on your computer and go only to their own provider.",
+  "tags": [
+    "ai",
+    "bar",
+    "developer"
+  ],
+  "icon": "monitoring",
+  "source": {
+    "path": "items/plugins/ai-usage"
+  }
+}
