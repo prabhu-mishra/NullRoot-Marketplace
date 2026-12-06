@@ -1,0 +1,17 @@
+{
+  "id": "nullroot-day",
+  "kind": "theme",
+  "name": "NullRoot Day",
+  "author": "NullRoot",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "description": "The same calm shapes in a light, creamy look. Wallpaper, colours, font and corners in one click.",
+  "tags": [
+    "light",
+    "official"
+  ],
+  "preview": "items/themes/nullroot-day/preview.jpg",
+  "source": {
+    "path": "items/themes/nullroot-day"
+  }
+}

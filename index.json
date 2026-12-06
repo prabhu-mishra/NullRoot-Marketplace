@@ -1,0 +1,79 @@
+{
+  "format": 1,
+  "repo": "https://github.com/prabhu-mishra/NullRoot-Marketplace",
+  "raw": "https://raw.githubusercontent.com/prabhu-mishra/NullRoot-Marketplace/main/",
+  "items": [
+    {
+      "id": "nullroot-day",
+      "kind": "theme",
+      "name": "NullRoot Day",
+      "author": "NullRoot",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "description": "The same calm shapes in a light, creamy look. Wallpaper, colours, font and corners in one click.",
+      "tags": [
+        "light",
+        "official"
+      ],
+      "preview": "items/themes/nullroot-day/preview.jpg",
+      "source": {
+        "path": "items/themes/nullroot-day"
+      }
+    },
+    {
+      "id": "nullroot-night",
+      "kind": "theme",
+      "name": "NullRoot Night",
+      "author": "NullRoot",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "description": "Deep warm dark, soft shapes, the NullRoot colours. Wallpaper, colours, font and corners in one click.",
+      "tags": [
+        "dark",
+        "official"
+      ],
+      "preview": "items/themes/nullroot-night/preview.jpg",
+      "source": {
+        "path": "items/themes/nullroot-night"
+      }
+    },
+    {
+      "id": "nullroot-dark",
+      "kind": "wallpaper",
+      "name": "NullRoot Dark",
+      "author": "NullRoot",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "description": "Material 3 shapes on warm dark, 4K.",
+      "tags": [
+        "4k",
+        "official"
+      ],
+      "preview": "items/wallpapers/nullroot-dark/preview.jpg",
+      "source": {
+        "url": "https://github.com/prabhu-mishra/NullRoot-Marketplace/releases/download/wallpapers-1/nullroot-dark.png",
+        "sha256": "021a847ec3c220c1b478c51f21231f42a6a4f84bbbec856bac23cf8ac0f0fd24",
+        "file": "nullroot-dark.png"
+      }
+    },
+    {
+      "id": "nullroot-light",
+      "kind": "wallpaper",
+      "name": "NullRoot Light",
+      "author": "NullRoot",
+      "version": "1.0.0",
+      "license": "CC-BY-4.0",
+      "description": "Material 3 shapes on soft cream, 4K.",
+      "tags": [
+        "4k",
+        "official"
+      ],
+      "preview": "items/wallpapers/nullroot-light/preview.jpg",
+      "source": {
+        "url": "https://github.com/prabhu-mishra/NullRoot-Marketplace/releases/download/wallpapers-1/nullroot-light.png",
+        "sha256": "b584ce4bd1530db0e9d26a2a43e4dd34ccef3a36d9b6af531e1cac9be0cc2365",
+        "file": "nullroot-light.png"
+      }
+    }
+  ]
+}

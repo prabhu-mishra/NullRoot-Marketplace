@@ -1,0 +1,11 @@
+{
+  "name": "NullRoot Day",
+  "desc": "The same calm shapes in a light, creamy look.",
+  "icon": "light_mode",
+  "dark": false,
+  "scheme": "scheme-tonal-spot",
+  "font": "Roboto",
+  "rounding": 1.0,
+  "border": "comet",
+  "wallpaper": "wallpaper.jpg"
+}

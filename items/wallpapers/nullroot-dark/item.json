@@ -1,0 +1,19 @@
+{
+  "id": "nullroot-dark",
+  "kind": "wallpaper",
+  "name": "NullRoot Dark",
+  "author": "NullRoot",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "description": "Material 3 shapes on warm dark, 4K.",
+  "tags": [
+    "4k",
+    "official"
+  ],
+  "preview": "items/wallpapers/nullroot-dark/preview.jpg",
+  "source": {
+    "url": "https://github.com/prabhu-mishra/NullRoot-Marketplace/releases/download/wallpapers-1/nullroot-dark.png",
+    "sha256": "021a847ec3c220c1b478c51f21231f42a6a4f84bbbec856bac23cf8ac0f0fd24",
+    "file": "nullroot-dark.png"
+  }
+}

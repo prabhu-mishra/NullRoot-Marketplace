@@ -1,0 +1,11 @@
+{
+  "name": "NullRoot Night",
+  "desc": "Deep warm dark, soft shapes, the NullRoot colours.",
+  "icon": "dark_mode",
+  "dark": true,
+  "scheme": "scheme-tonal-spot",
+  "font": "Roboto",
+  "rounding": 1.0,
+  "border": "comet",
+  "wallpaper": "wallpaper.jpg"
+}

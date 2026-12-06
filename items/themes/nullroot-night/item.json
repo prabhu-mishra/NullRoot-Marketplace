@@ -1,0 +1,17 @@
+{
+  "id": "nullroot-night",
+  "kind": "theme",
+  "name": "NullRoot Night",
+  "author": "NullRoot",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "description": "Deep warm dark, soft shapes, the NullRoot colours. Wallpaper, colours, font and corners in one click.",
+  "tags": [
+    "dark",
+    "official"
+  ],
+  "preview": "items/themes/nullroot-night/preview.jpg",
+  "source": {
+    "path": "items/themes/nullroot-night"
+  }
+}
