@@ -110,6 +110,75 @@
       "source": {
         "path": "items/plugins/asus-control"
       }
+    },
+    {
+      "id": "github",
+      "kind": "plugin",
+      "name": "GitHub",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "What needs you on GitHub, in the bar: pull requests waiting for your review, your own PRs with their checks and reviews, and issues assigned to you. Tells you when a review is requested or your checks fail. Uses the GitHub CLI (gh), so your login stays with gh and nothing goes anywhere but GitHub.",
+      "tags": [
+        "developer",
+        "bar",
+        "github"
+      ],
+      "icon": "merge",
+      "source": {
+        "path": "items/plugins/github"
+      }
+    },
+    {
+      "id": "countdown",
+      "kind": "widget",
+      "name": "Countdown",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "A desktop widget with the days left until your deadlines, exams and launches: the next one big, the rest below. Reminds you the day before and on the day. Add dates in Settings \u2192 Plugins.",
+      "tags": [
+        "productivity",
+        "widget"
+      ],
+      "icon": "event_upcoming",
+      "source": {
+        "path": "items/widgets/countdown"
+      }
+    },
+    {
+      "id": "habits",
+      "kind": "widget",
+      "name": "Habits",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "A habit tracker on your desktop: tap a habit to tick it off for today, see your last 7 days and your streak. An optional evening reminder if some are left. Add habits in Settings \u2192 Plugins.",
+      "tags": [
+        "productivity",
+        "widget"
+      ],
+      "icon": "task_alt",
+      "source": {
+        "path": "items/widgets/habits"
+      }
+    },
+    {
+      "id": "screen-time",
+      "kind": "widget",
+      "name": "Screen Time",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "A desktop widget with how long you used each app today, and a chart of your last 7 days. It counts only while you're at the computer (watching a video counts), and everything stays on your computer.",
+      "tags": [
+        "productivity",
+        "widget"
+      ],
+      "icon": "hourglass_top",
+      "source": {
+        "path": "items/widgets/screen-time"
+      }
     }
   ]
 }

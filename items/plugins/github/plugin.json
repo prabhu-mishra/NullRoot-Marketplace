@@ -1,0 +1,11 @@
+{
+    "name": "GitHub",
+    "description": "Pull requests waiting for your review, your own PRs with their checks, and issues assigned to you, in the bar.",
+    "author": "Prabhu Mishra",
+    "version": "1.0.0",
+    "icon": "merge",
+    "requires": ["gh", "python3"],
+    "daemon": "Daemon.qml",
+    "bar": "Bar.qml",
+    "settings": "Settings.qml"
+}
