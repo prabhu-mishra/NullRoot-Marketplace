@@ -2,7 +2,7 @@
     "name": "Screen Time",
     "description": "How long you used each app today, and your last 7 days.",
     "author": "Prabhu Mishra",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "hourglass_top",
     "daemon": "Daemon.qml",
     "desktop": "Desktop.qml",

@@ -1,0 +1,10 @@
+{
+    "name": "SSC syllabus",
+    "description": "The SSC exams' syllabus, subject by subject: tick off topics as you finish them.",
+    "author": "Prabhu Mishra",
+    "version": "1.0.0",
+    "icon": "fact_check",
+    "daemon": "Daemon.qml",
+    "desktop": "Desktop.qml",
+    "settings": "Settings.qml"
+}

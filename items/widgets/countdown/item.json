@@ -3,7 +3,7 @@
   "kind": "widget",
   "name": "Countdown",
   "author": "Prabhu Mishra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "A desktop widget with the days left until your deadlines, exams and launches: the next one big, the rest below. Reminds you the day before and on the day. Add dates in Settings → Plugins.",
   "tags": ["productivity", "widget"],

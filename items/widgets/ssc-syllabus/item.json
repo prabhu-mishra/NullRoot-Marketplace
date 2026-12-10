@@ -1,0 +1,12 @@
+{
+  "id": "ssc-syllabus",
+  "kind": "widget",
+  "name": "SSC syllabus",
+  "author": "Prabhu Mishra",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "The syllabus of SSC's one-day exams (CGL, CHSL, MTS, CPO, GD) as a checklist: Quantitative aptitude, Reasoning, English, General awareness and Computer. Tick a topic when it's done, or mark it revised; each subject shows how far you are. Hide the subjects your exam doesn't have and add your own topics in Settings → Plugins. Topic list based on the CGL and CHSL syllabus; check ssc.gov.in for your exam's latest notification.",
+  "tags": ["productivity", "study", "widget"],
+  "icon": "fact_check",
+  "source": { "path": "items/widgets/ssc-syllabus" }
+}

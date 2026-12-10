@@ -80,7 +80,7 @@
       "kind": "plugin",
       "name": "AI Usage",
       "author": "Prabhu Mishra",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "license": "MIT",
       "description": "Your AI plans at a glance in the bar: Claude Code and Codex limits with how fast you're using them, tokens, and prepaid balances for OpenRouter, DeepSeek and Moonshot. Keys stay on your computer and go only to their own provider.",
       "tags": [
@@ -98,7 +98,7 @@
       "kind": "plugin",
       "name": "ASUS Control",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "For ASUS laptops: performance profile, GPU mode, panel overdrive, keyboard light and fan curves from the bar and the control centre. A one-time setup (asks for your password once) lets you change them without sudo.",
       "tags": [
@@ -116,7 +116,7 @@
       "kind": "plugin",
       "name": "GitHub",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "What needs you on GitHub, in the bar: pull requests waiting for your review, your own PRs with their checks and reviews, and issues assigned to you. Tells you when a review is requested or your checks fail. Uses the GitHub CLI (gh), so your login stays with gh and nothing goes anywhere but GitHub.",
       "tags": [
@@ -134,7 +134,7 @@
       "kind": "widget",
       "name": "Countdown",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "A desktop widget with the days left until your deadlines, exams and launches: the next one big, the rest below. Reminds you the day before and on the day. Add dates in Settings \u2192 Plugins.",
       "tags": [
@@ -151,7 +151,7 @@
       "kind": "widget",
       "name": "Current affairs",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "The Press Information Bureau's latest press releases on your desktop, in English or Hindi: new ones today are marked, tap one to read it on pib.gov.in. Useful for UPSC and other exams' current affairs. Checks every 2 hours; nothing else is sent anywhere.",
       "tags": [
@@ -169,7 +169,7 @@
       "kind": "widget",
       "name": "Habits",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "A habit tracker on your desktop: tap a habit to tick it off for today, see your last 7 days and your streak. An optional evening reminder if some are left. Add habits in Settings \u2192 Plugins.",
       "tags": [
@@ -186,7 +186,7 @@
       "kind": "widget",
       "name": "Screen Time",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "A desktop widget with how long you used each app today, and a chart of your last 7 days. It counts only while you're at the computer (watching a video counts), and everything stays on your computer.",
       "tags": [
@@ -199,11 +199,29 @@
       }
     },
     {
+      "id": "ssc-syllabus",
+      "kind": "widget",
+      "name": "SSC syllabus",
+      "author": "Prabhu Mishra",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "The syllabus of SSC's one-day exams (CGL, CHSL, MTS, CPO, GD) as a checklist: Quantitative aptitude, Reasoning, English, General awareness and Computer. Tick a topic when it's done, or mark it revised; each subject shows how far you are. Hide the subjects your exam doesn't have and add your own topics in Settings \u2192 Plugins. Topic list based on the CGL and CHSL syllabus; check ssc.gov.in for your exam's latest notification.",
+      "tags": [
+        "productivity",
+        "study",
+        "widget"
+      ],
+      "icon": "fact_check",
+      "source": {
+        "path": "items/widgets/ssc-syllabus"
+      }
+    },
+    {
       "id": "study-tracker",
       "kind": "widget",
       "name": "Study tracker",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "Track how long you study each subject: tap a subject to start its timer, tap again to stop. Today's total against your daily goal, your streak of goal days, and a chart of your week. Starts with the UPSC subjects (or SSC, banking, or your own); a notification when you reach your goal.",
       "tags": [
@@ -221,7 +239,7 @@
       "kind": "widget",
       "name": "UPSC syllabus",
       "author": "Prabhu Mishra",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "license": "MIT",
       "description": "The UPSC Civil Services syllabus as a checklist: Prelims (GS and CSAT) and Mains (Essay, GS 1\u20134, your optional). Tick a topic when it's done, or mark it revised; each paper shows how far you are. Add your optional subject's topics in Settings \u2192 Plugins. Topic list based on the official syllabus; check upsc.gov.in for the latest notification.",
       "tags": [

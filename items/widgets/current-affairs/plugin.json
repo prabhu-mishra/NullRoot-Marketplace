@@ -2,7 +2,7 @@
     "name": "Current affairs",
     "description": "Today's press releases from the Government of India (PIB), in English or Hindi.",
     "author": "Prabhu Mishra",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "newspaper",
     "daemon": "Daemon.qml",
     "desktop": "Desktop.qml",

@@ -2,7 +2,7 @@
     "name": "ASUS Control",
     "description": "Performance profile, keyboard light, GPU mode and fans for ASUS laptops.",
     "author": "Prabhu Mishra",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "speed",
     "requires": ["brightnessctl"],
     "daemon": "Daemon.qml",

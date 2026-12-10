@@ -1,8 +1,7 @@
 import QtQuick
 import qs.config
 import qs.components
-import qs.settings.parts
-
+import qs.modules.settings.parts
 // NullRoot Settings → Plugins → AI Usage.
 Column {
     id: root

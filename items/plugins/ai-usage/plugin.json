@@ -2,7 +2,7 @@
     "name": "AI Usage",
     "description": "Plan limits, pace, tokens and prepaid balances for your AI agents and providers.",
     "author": "Prabhu Mishra",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "icon": "monitoring",
     "requires": [
         "python3"

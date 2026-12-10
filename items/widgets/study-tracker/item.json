@@ -3,7 +3,7 @@
   "kind": "widget",
   "name": "Study tracker",
   "author": "Prabhu Mishra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "Track how long you study each subject: tap a subject to start its timer, tap again to stop. Today's total against your daily goal, your streak of goal days, and a chart of your week. Starts with the UPSC subjects (or SSC, banking, or your own); a notification when you reach your goal.",
   "tags": ["productivity", "study", "widget"],

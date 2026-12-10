@@ -2,8 +2,7 @@ import QtQuick
 import qs.config
 import qs.components
 import qs.services
-import qs.settings.parts
-
+import qs.modules.settings.parts
 // NullRoot Settings → Plugins → Habits: add, order and remove habits; the reminder.
 Column {
     id: root

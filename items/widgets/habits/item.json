@@ -3,7 +3,7 @@
   "kind": "widget",
   "name": "Habits",
   "author": "Prabhu Mishra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "A habit tracker on your desktop: tap a habit to tick it off for today, see your last 7 days and your streak. An optional evening reminder if some are left. Add habits in Settings → Plugins.",
   "tags": ["productivity", "widget"],

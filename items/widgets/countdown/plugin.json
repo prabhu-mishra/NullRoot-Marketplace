@@ -2,7 +2,7 @@
     "name": "Countdown",
     "description": "Days left until your deadlines, exams and launches.",
     "author": "Prabhu Mishra",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "event_upcoming",
     "daemon": "Daemon.qml",
     "desktop": "Desktop.qml",

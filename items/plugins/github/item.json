@@ -3,7 +3,7 @@
   "kind": "plugin",
   "name": "GitHub",
   "author": "Prabhu Mishra",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "description": "What needs you on GitHub, in the bar: pull requests waiting for your review, your own PRs with their checks and reviews, and issues assigned to you. Tells you when a review is requested or your checks fail. Uses the GitHub CLI (gh), so your login stays with gh and nothing goes anywhere but GitHub.",
   "tags": ["developer", "bar", "github"],

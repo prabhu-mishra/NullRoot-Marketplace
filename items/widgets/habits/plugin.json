@@ -2,7 +2,7 @@
     "name": "Habits",
     "description": "Tick off your daily habits and keep your streak going.",
     "author": "Prabhu Mishra",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "task_alt",
     "daemon": "Daemon.qml",
     "desktop": "Desktop.qml",
