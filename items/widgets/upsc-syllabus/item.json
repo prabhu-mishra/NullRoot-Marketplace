@@ -1,0 +1,12 @@
+{
+  "id": "upsc-syllabus",
+  "kind": "widget",
+  "name": "UPSC syllabus",
+  "author": "Prabhu Mishra",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "The UPSC Civil Services syllabus as a checklist: Prelims (GS and CSAT) and Mains (Essay, GS 1–4, your optional). Tick a topic when it's done, or mark it revised; each paper shows how far you are. Add your optional subject's topics in Settings → Plugins. Topic list based on the official syllabus; check upsc.gov.in for the latest notification.",
+  "tags": ["productivity", "study", "widget"],
+  "icon": "checklist",
+  "source": { "path": "items/widgets/upsc-syllabus" }
+}

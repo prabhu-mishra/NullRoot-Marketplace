@@ -1,0 +1,10 @@
+{
+    "name": "UPSC syllabus",
+    "description": "The Civil Services syllabus, paper by paper: tick off topics as you finish them.",
+    "author": "Prabhu Mishra",
+    "version": "1.0.0",
+    "icon": "checklist",
+    "daemon": "Daemon.qml",
+    "desktop": "Desktop.qml",
+    "settings": "Settings.qml"
+}

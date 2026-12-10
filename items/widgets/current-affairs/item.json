@@ -1,0 +1,12 @@
+{
+  "id": "current-affairs",
+  "kind": "widget",
+  "name": "Current affairs",
+  "author": "Prabhu Mishra",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "The Press Information Bureau's latest press releases on your desktop, in English or Hindi: new ones today are marked, tap one to read it on pib.gov.in. Useful for UPSC and other exams' current affairs. Checks every 2 hours; nothing else is sent anywhere.",
+  "tags": ["news", "study", "widget"],
+  "icon": "newspaper",
+  "source": { "path": "items/widgets/current-affairs" }
+}

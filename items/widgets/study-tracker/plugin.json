@@ -1,0 +1,10 @@
+{
+    "name": "Study tracker",
+    "description": "Time per subject, a daily goal, your streak and your week.",
+    "author": "Prabhu Mishra",
+    "version": "1.0.0",
+    "icon": "school",
+    "daemon": "Daemon.qml",
+    "desktop": "Desktop.qml",
+    "settings": "Settings.qml"
+}
