@@ -52,6 +52,8 @@ From a terminal: `python3 ~/NullRoot-Shell/scripts/market.py fetch`, then `insta
    - **Plugin / widget:** the folder is the plugin, with its `plugin.json`
      (see `plugins/template` in NullRoot-Shell). Or keep it in your own repo and use
      `"source": { "repo": "https://github.com/you/your-plugin", "ref": "<full commit hash>" }`.
+     Popups that open from the bar use `BarPopup`, so Esc or a click anywhere else closes them
+     (the check refuses `PopupWindow` and `HyprlandFocusGrab`; mark a hover tip with `// hover tip`).
    - **Wallpaper:** only `item.json` and `preview.jpg` (640 px). Attach the full picture to your
      pull request; it's added to a release and the item points at it with
      `"source": { "url": "…", "sha256": "…", "file": "name.png" }`.

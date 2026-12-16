@@ -1,7 +1,6 @@
 import QtQuick
 import QtQuick.Shapes
 import Quickshell
-import Quickshell.Hyprland
 import qs.config
 import qs.components
 
@@ -16,7 +15,7 @@ Island {
     interactive: true
     padding: 8
     spacing: 6
-    onClicked: m => { if (m.button === Qt.RightButton) plugin.openSettings(); else panel.visible = !panel.visible }
+    onClicked: m => { if (m.button === Qt.RightButton) plugin.openSettings(); else panel.open = !panel.open }
 
     // ring showing the highest limit
     Item {
@@ -43,18 +42,13 @@ Island {
     }
 
     // ── native panel under (or beside) the bar ──
-    PopupWindow {
+    // (Esc or a click anywhere else closes it)
+    BarPopup {
         id: panel
-        visible: false
-        color: "transparent"
-        implicitWidth: 380
-        implicitHeight: Math.min(620, body.implicitHeight + 24)
-        anchor.item: root
-        anchor.rect.x: Theme.barPosition === "left" ? root.width + 8 : Theme.barPosition === "right" ? -implicitWidth - 8 : root.width - implicitWidth
-        anchor.rect.y: Theme.barPosition === "top" ? root.height + 10 : Theme.barPosition === "bottom" ? -implicitHeight - 10 : 0
-        onVisibleChanged: if (visible) root.d?.refresh()
-
-        HyprlandFocusGrab { windows: [panel]; active: panel.visible; onCleared: panel.visible = false }
+        anchorItem: root
+        cardWidth: 380
+        cardHeight: Math.min(620, body.implicitHeight + 24)
+        onOpenChanged: if (open) root.d?.refresh()
 
         Rectangle {
             anchors.fill: parent
@@ -80,7 +74,7 @@ Island {
                             anchors { right: parent.right; verticalCenter: parent.verticalCenter }
                             spacing: 4
                             IconButton { size: 34; icon: "refresh"; onClicked: root.d.refresh() }
-                            IconButton { size: 34; icon: "settings"; onClicked: { panel.visible = false; root.plugin.openSettings() } }
+                            IconButton { size: 34; icon: "settings"; onClicked: { panel.open = false; root.plugin.openSettings() } }
                         }
                     }
                     Repeater {

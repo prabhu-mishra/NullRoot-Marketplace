@@ -16,6 +16,25 @@ KINDS = {"themes": "theme", "wallpapers": "wallpaper", "plugins": "plugin", "wid
 NEED = ("id", "kind", "name", "author", "version", "license", "description", "source")
 
 
+def old_popups(folder, rel):
+    """Popups have to close on Esc and on a click anywhere else. BarPopup does;
+    PopupWindow and HyprlandFocusGrab don't. A hover tip may be a PopupWindow:
+    write "// hover tip" on its line."""
+    errs = []
+    for d, _, files in os.walk(folder):
+        for n in sorted(files):
+            if not n.endswith(".qml"):
+                continue
+            with open(os.path.join(d, n), encoding="utf-8") as f:
+                for i, line in enumerate(f, 1):
+                    code, _, note = line.partition("//")
+                    m = re.search(r"\b(PopupWindow|HyprlandFocusGrab)\s*\{", code)
+                    if m and not (m.group(1) == "PopupWindow" and "hover tip" in note):
+                        where = os.path.join(rel, os.path.relpath(os.path.join(d, n), folder))
+                        errs.append(f"{where}:{i}: use BarPopup, not {m.group(1)} (Esc and a click elsewhere must close it)")
+    return errs
+
+
 def check(folder, kind):
     errs = []
     p = os.path.join(folder, "item.json")
@@ -54,6 +73,8 @@ def check(folder, kind):
         errs.append(f"{rel}: source needs path, repo+ref or url+sha256")
     if kind in ("plugin", "widget") and "path" in src and not os.path.isfile(os.path.join(folder, "plugin.json")):
         errs.append(f"{rel}: a plugin needs plugin.json")
+    if kind in ("plugin", "widget") and "path" in src:
+        errs += old_popups(folder, rel)
     if kind == "theme" and "path" in src and not os.path.isfile(os.path.join(folder, "theme.json")):
         errs.append(f"{rel}: a theme needs theme.json")
     return it, errs
