@@ -3,9 +3,9 @@
   "kind": "widget",
   "name": "Screen Time",
   "author": "Prabhu Mishra",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "license": "MIT",
-  "description": "A desktop widget with how long you used each app today, and a chart of your last 7 days. It counts only while you're at the computer (watching a video counts), and everything stays on your computer.",
+  "description": "A desktop widget with how long you used each app today, and a chart of your last 7 days. Set a daily limit for an app or a site like YouTube, and get reminded to take breaks. It counts only while you're at the computer (watching a video counts), and everything stays on your computer.",
   "tags": ["productivity", "widget"],
   "icon": "hourglass_top",
   "source": { "path": "items/widgets/screen-time" }

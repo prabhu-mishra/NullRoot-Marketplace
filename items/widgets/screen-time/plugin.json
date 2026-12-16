@@ -1,8 +1,8 @@
 {
     "name": "Screen Time",
-    "description": "How long you used each app today, and your last 7 days.",
+    "description": "How long you used each app today, with daily limits and break reminders.",
     "author": "Prabhu Mishra",
-    "version": "1.0.1",
+    "version": "1.1.0",
     "icon": "hourglass_top",
     "daemon": "Daemon.qml",
     "desktop": "Desktop.qml",
